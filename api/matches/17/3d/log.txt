@@ -1,6 +1,19 @@
 ===== pipeline.log =====
 
 
+===== analyze.log =====
+Puntos: 79 · fiabilidad {'parcial': 51, 'dudoso': 21, 'fiable': 7}
+Avisos: {'saque_no_visto': 60, 'final_no_cuadra': 29, 'bote_fuera_y_sigue': 2, 'saltos_de_bola': 10, 'golpe_final_descartado': 19, 'reproyeccion_alta': 4, 'mismo_jugador_dos_golpes': 2, 'saque_fuera_de_turno': 5, 'sin_golpes': 5, 'final_desconocido': 7, 'red_repetida': 1, 'golpes_sin_bote': 2}
+Rubén Santana: gana 43/79 · al saque 19/33 · al resto 13/27
+  golpes 60 (utilizables 27) · velocidad mediana 8.1 m/s, máx. 22.0 · altura sobre la red 14.0 cm
+  saques {'largo': 7, 'medio': 5, 'corto': 4} · peloteo {'largo': 6, 'corto': 2, 'medio': 3} · finales {'ganador': 1, 'saque_fallado': 10, 'fallo_sin_bote': 3, 'saque_directo': 2, 'fallo_red': 3}
+  por golpes del punto {'1-3': {'n': 57, 'won': 32}, '4-6': {'n': 1, 'won': 0}, '7+': {'n': 0, 'won': 0}} · {'derecha': {'n': 7, 'speed_median': 8.3, 'speed_max': 17.2, 'in_pct': 71}, 'revés': {'n': 7, 'speed_median': 10.8, 'speed_max': 22.0, 'in_pct': 57}}
+Alex Coronado: gana 36/79 · al saque 14/27 · al resto 14/33
+  golpes 57 (utilizables 18) · velocidad mediana 6.5 m/s, máx. 17.5 · altura sobre la red 11.0 cm
+  saques {'medio': 9, 'corto': 3, 'largo': 2} · peloteo {'largo': 1, 'medio': 3} · finales {'saque_fallado': 12, 'fallo_sin_bote': 9, 'fallo_red': 2, 'saque_directo': 1}
+  por golpes del punto {'1-3': {'n': 57, 'won': 25}, '4-6': {'n': 1, 'won': 1}, '7+': {'n': 0, 'won': 0}} · {'derecha': {'n': 6, 'speed_median': 8.4, 'speed_max': 14.5, 'in_pct': 33}, 'revés': {'n': 3, 'speed_median': 9.9, 'speed_max': 15.4, 'in_pct': 67}}
+
+
 ===== lift.log =====
   100000 peloteos, 22977935 fotogramas en 118 s: C:\Users\alexc\Documents\Pruebas\Table Tennis Score Tracking\data\runs3d\17\lift_synth.npz
 C:\Users\alexc\Documents\Pruebas\Table Tennis Score Tracking\tt3d\tt3d\lift\net.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
@@ -148,6 +161,11 @@ load C:\Users\alexc\.cache\rtmlib\hub\checkpoints\rtmw3d-x_8xb64_cocktail14-384x
 load C:\Users\alexc\.cache\rtmlib\hub\checkpoints\rtmw3d-x_8xb64_cocktail14-384x288-b0a0eab7_20240626.onnx with onnxruntime backend
 C:\Users\alexc\Documents\Pruebas\Table Tennis Score Tracking\tt3d\tt3d\pose\players3d.py:469: RuntimeWarning: invalid value encountered in scalar divide
   return np.degrees(np.arccos(np.clip(u @ w / np.linalg.norm(u) / np.linalg.norm(w), -1, 1)))
+  suelo efectivo estimado con 23 golpes: +0.026 m (la bola queda 0.984 veces más lejos que la mano; p10–p90 [0.658, 1.124])
+  suelo +0.026 m · contacto bola/mano tras corregir: {'n': 23, 'k_median': 0.995, 'k_p10_p90': [0.67, 1.142]} · estaturas: Rubén Santana 1.62 m, Alex Coronado 1.67 m
+  Rubén Santana: 14 golpes medidos (7 de derecha, 7 de revés)
+  Alex Coronado: 9 golpes medidos (6 de derecha, 3 de revés)
+  jugadores: {'A': {'name': 'Rubén Santana', 'color': '#dc498e', 'shirt': '#553745', 'hand': 'R', 'hand_votes': [129.0, 164.0]}, 'B': {'name': 'Alex Coronado', 'color': '#dc4970', 'shirt': '#5c2533', 'hand': 'R', 'hand_votes': [66.0, 125.0]}} · 114 s
 
 
 ===== segment.log =====
