@@ -1,0 +1,1 @@
+{"chain": [49684, 49702, 19], "events": [{"f": 49688, "kind": "bounce", "pos": [0.337, 0.78, 1.452], "t": 0.45}], "segments": [{"f0": 49684, "f1": 49688, "n_obs": 5, "median_px": 9.23, "max_px": 19.16}, {"f0": 49688, "f1": 49702, "n_obs": 15, "median_px": 16.27, "max_px": 122.02}], "kin": [], "source": "lift", "lift_events": [[49688, "bounce"]]}

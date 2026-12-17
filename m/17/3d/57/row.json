@@ -1,0 +1,1 @@
+{"id": 57, "winner": "der", "score_after": [9, 0, 2, 8], "status": "ok", "source": "lift", "seconds": 12.3, "frames": [58071, 59421], "chain_frames": 107, "coverage": 1.0, "events": "bbGGGG", "hits": 4, "bounces": 2, "nets": 0, "px_median": 1.0, "px_p90": 2.0, "trimmed": 0, "flags": []}

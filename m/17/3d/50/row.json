@@ -1,0 +1,1 @@
+{"id": 50, "winner": "izq", "score_after": [8, 0, 2, 2], "status": "ok", "source": "lift", "seconds": 15.4, "frames": [53125, 53395], "chain_frames": 107, "coverage": 0.79, "events": "bGbGbG", "hits": 3, "bounces": 3, "nets": 0, "px_median": 5.0, "px_p90": 12.3, "trimmed": 4, "flags": []}

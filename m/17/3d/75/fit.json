@@ -1,0 +1,1 @@
+{"chain": [81424, 81450, 27], "events": [{"f": 81451, "kind": "hit", "pos": [0.726, 0.957, 2.696], "t": -0.008}], "segments": [{"f0": 81424, "f1": 81451, "n_obs": 27, "median_px": 2.93, "max_px": 14.2}], "kin": [{"f": 81448, "t": 81448.15, "kind": "hit", "strength": 33.5, "uv": [2774.2, 1262.8]}], "source": "kinematics", "lift_events": []}
